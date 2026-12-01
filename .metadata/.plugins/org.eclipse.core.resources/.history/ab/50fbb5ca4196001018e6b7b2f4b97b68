@@ -1,0 +1,13 @@
+package Array;
+
+public class FindAnagramTogether {
+
+	public static void main(String[] args) 
+	{
+		String a[]= {"bat","tab","tap","pat","atp"};
+		// output will be[bat,tab]
+		//[tap,pat,atp]
+
+	}
+
+}

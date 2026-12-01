@@ -1,0 +1,28 @@
+package ExcelDataDriven;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class exceldata1 {
+
+	public static void main(String[] args) throws FileNotFoundException 
+	{
+		//Create workBook object 
+		FileInputStream fis = new FileInputStream("C:\\Users\\Dhananjay Sarak\\OneDrive\\Desktop\\Anjali S\\Input.xlsx");
+		XSSFWorkbook workbook = new XSSFWorkbook();
+		//get sheet count and the sheet name
+		
+		int sheet = workbook.getNumberOfSheets();
+		for(int i=0;i<sheet;i++)
+		{
+			if(workbook.getSheetName(sheet).equalsIgnoreCase("testcase"))
+			{
+				XSSFSheet sheetA = workbook.getSheetAt(i);
+			}
+		}
+	}
+
+}

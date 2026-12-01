@@ -1,0 +1,34 @@
+package APIBasic.API;
+
+import io.restassured.path.json.JsonPath;
+import payload.Reusablemethod;
+import payload.addplace;
+
+public class complexJson {
+
+	public static void main(String[] args) 
+	{
+		//if we have Sample Response/Mock then how to Validate
+		
+		JsonPath js = Reusablemethod.rowJson(addplace.complexjson());
+		
+		//print no of cources
+		int count = js.getInt("courses.size()");
+		System.out.println("No of Cources: "+ count);
+		
+		//Print Purchase Amount
+		int purchaseAmount =js.getInt("dashboard.purchaseAmount");
+		System.out.println("p Amount: "+ purchaseAmount);
+		
+		//Print Title of the first course
+		String title =js.getString("courses[0]");
+		System.out.println("First: "+ title);
+		
+		//for(int i=0;i<count;i++)
+		//{
+			//String title = js.getString("courses["+ i +"]");
+		//}
+
+	}
+
+}

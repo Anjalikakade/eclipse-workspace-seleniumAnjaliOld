@@ -1,0 +1,17 @@
+package ExcelDataDriven;
+
+import java.io.FileNotFoundException;
+import java.util.List;
+
+public class sampleTestCase {
+
+	public static void main(String[] args) throws FileNotFoundException 
+	{
+		//Create object of exceldata1 class to read excel value
+		exceldata1 exl = new exceldata1();
+		
+		exl.getData();
+		//System.out.println(l.get(0));
+	}
+
+}

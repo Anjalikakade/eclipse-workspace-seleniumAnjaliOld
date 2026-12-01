@@ -1,0 +1,11 @@
+package Array;
+
+public class ArraySecondLargestNumber {
+
+	public static void main(String[] args) 
+	{
+		int[] a = {20,10,40,34,77};
+
+	}
+
+}

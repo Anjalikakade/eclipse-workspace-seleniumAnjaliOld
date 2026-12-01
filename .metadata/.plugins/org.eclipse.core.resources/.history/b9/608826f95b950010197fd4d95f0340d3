@@ -1,0 +1,11 @@
+package ExcelDataDriven;
+
+public class sampleTestCase {
+
+	public static void main(String[] args) 
+	{
+		//Create object of exceldata1 class to read excel value
+
+	}
+
+}

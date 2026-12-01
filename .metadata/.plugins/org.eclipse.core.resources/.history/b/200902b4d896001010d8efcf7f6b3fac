@@ -1,0 +1,23 @@
+package Array;
+
+public class RotateArrayByKPosition {
+
+	public static void main(String[] args) 
+	{
+		int a[]= {1,2,3,4,5};
+		int k=2;
+		//rotate by k=2
+		//output [4,5,1,2,3] --rotate by last two element
+		int n = a.length;
+		int result[] = new int[n];
+		//add last two element
+		
+		for(int i=0;i<k;i++)
+		{
+			result[i]=a[n-k+i];
+		}
+		
+
+	}
+
+}

@@ -1,0 +1,15 @@
+package Array;
+
+public class Problems 
+{
+	//Find All Prefix Groups and Their Frequencies
+	String[] a = {"12gv", "23kn", "12ok", "2kn", "23rd", "2ok"};
+	
+	//Find Unique Pairs That Sum to a Target
+	int[] nums = {1, 5, 7, -1, 5};
+	int target = 6;
+	
+	//Longest Common Prefix Among Strings
+	String[] words = {"automation", "auto", "autograph", "autopsy"};
+
+}

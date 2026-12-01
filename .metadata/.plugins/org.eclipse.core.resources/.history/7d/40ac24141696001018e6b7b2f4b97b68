@@ -1,0 +1,14 @@
+package Array;
+
+import java.lang.reflect.Array;
+
+public class ArrayFindCountFirstDigit {
+
+	public static void main(String[] args) 
+	{
+	   String a[]= {"12gv","23kn","12ok","2kn"};
+	   
+
+	}
+
+}
